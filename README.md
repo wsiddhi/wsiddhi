@@ -55,22 +55,22 @@ AI-powered Gmail Summarization Platform using NLP and Transformer Models.
 
 # 💼 Featured Projects
 
-### 🔥 FINSPIRE
+### FINSPIRE
 Real-time Financial Sentiment Analysis Platform powered by FinBERT.
 
-### 📧 MailGlance
+### MailGlance
 AI-powered Email Summarization Platform using Transformers.
 
-### 🍲 Smart Recipe Recommender
+###  Smart Recipe Recommender
 NLP-based Intelligent Recipe Recommendation System.
 
-### 🤖 Trading Bot
+###  Trading Bot
 Automated Binance Futures Trading System.
 
-### 👁️ AI-based Glaucoma Prediction
+###  AI-based Glaucoma Prediction
 Machine Learning-powered Healthcare Prediction System.
 
-### 💰 Expense Tracker
+###  Expense Tracker
 Full Stack Finance Management Application using Angular & Django.
 
 ---
