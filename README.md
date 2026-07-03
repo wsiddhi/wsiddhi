@@ -51,15 +51,15 @@ AI-powered Gmail Summarization Platform using NLP and Transformer Models.
 
 ### [FINSPIRE](https://finspire-drab.vercel.app/)
 Real-time Financial Sentiment Analysis Platform powered by FinBERT.
-*🔗 [Live Demo](https://finspire-drab.vercel.app/) • [GitHub](https://github.com/wsiddhi/finspire)*
+*🔗 [Live Demo](https://finspire-drab.vercel.app/)*
 
 ### [Gadkot Vatsaru](https://gadkot-vatsaru.web.app/)
 Interactive platform showcasing historical insights and cultural content for Maharashtra's trekking community.
-*🔗 [Live Demo](https://gadkot-vatsaru.web.app/) • [GitHub](https://github.com/wsiddhi/gadkot-vatsaru)*
+*🔗 [Live Demo](https://gadkot-vatsaru.web.app/)*
 
 ### [Personal Portfolio](https://siddhi-portfolio-gamma.vercel.app/)
 My professional portfolio website showcasing my AI/ML work and projects.
-*🔗 [Live Demo](https://siddhi-portfolio-gamma.vercel.app/) • [GitHub](https://github.com/wsiddhi/Siddhi-portfolio)*
+*🔗 [Live Demo](https://siddhi-portfolio-gamma.vercel.app/)*
 
 ---
 
