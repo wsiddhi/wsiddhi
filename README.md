@@ -14,8 +14,6 @@ Building AI-powered systems using Machine Learning, NLP, Data Analytics, Backend
   <a href="https://medium.com/@waghmaresiddhu1607">✍️ Medium</a>
 </p>
 
-
-
 </div>
 
 ---
@@ -55,22 +53,31 @@ AI-powered Gmail Summarization Platform using NLP and Transformer Models.
 
 # 💼 Featured Projects
 
-### FINSPIRE
+### [FINSPIRE](https://finspire-drab.vercel.app/)
 Real-time Financial Sentiment Analysis Platform powered by FinBERT.
+*🔗 [Live Demo](https://finspire-drab.vercel.app/)*
+
+### [Gadkot Vatsaru](https://gadkot-vatsaru.web.app/)
+Interactive platform showcasing historical insights and cultural content.
+*🔗 [Live Demo](https://gadkot-vatsaru.web.app/)*
+
+### [Personal Portfolio](https://siddhi-portfolio-gamma.vercel.app/)
+My professional portfolio website showcasing my AI/ML work and projects.
+*🔗 [Live Demo](https://siddhi-portfolio-gamma.vercel.app/)*
 
 ### MailGlance
 AI-powered Email Summarization Platform using Transformers.
 
-###  Smart Recipe Recommender
+### Smart Recipe Recommender
 NLP-based Intelligent Recipe Recommendation System.
 
-###  Trading Bot
+### Trading Bot
 Automated Binance Futures Trading System.
 
-###  AI-based Glaucoma Prediction
+### AI-based Glaucoma Prediction
 Machine Learning-powered Healthcare Prediction System.
 
-###  Expense Tracker
+### Expense Tracker
 Full Stack Finance Management Application using Angular & Django.
 
 ---
